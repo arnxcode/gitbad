@@ -1,25 +1,38 @@
 class BankAccount: 
   def __init__(self, owner, balance): 
     self.owner = owner
-    self.balance = balance
-  
-  def get_owner(self): 
+    self.__balance = balance
+    
+  @property
+  def get_owner(self):
     print("Account owner:", self.owner )
     
-  def add_money(self): 
-    deposit = 0
-    for money in self.balance: 
-      deposit += money.add_money()
-    print("Deposit:", deposit)
+  def add_money(self, amount): 
+    if amount > 0:
+      self.__balance += amount
+      print("Deposit:", amount)
+    else: 
+      print("Invalid Deposit")
   
-  def show_balance: 
-    print("Your current balance is: UGX", self.balance)
+  def withdraw(self, amount): 
+    if amount > 0 and amount <= self.__balance:
+        self.__balance -= amount
+        print("Withdrawn:", amount)
+    
+    else: 
+      print("Invalid amount")
+      
+  @property 
+  def balance(self): 
+    
+    print("Your current balance is: UGX", self.__balance)
     
 account1 = BankAccount("Arnold", 50000)
-account1.add_money()
+account1.get_owner
 account1.add_money(20000)
-account1.show_balance()
+account1.withdraw(6000)
+account1.balance
+
   
   
-    
     

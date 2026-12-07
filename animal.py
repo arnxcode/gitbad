@@ -1,0 +1,19 @@
+class Animal: 
+  def __init__(self, name): 
+    self.name = name 
+    
+  def eat(self): 
+    print(f"{name} is eating.")
+    
+class Dog(Animal): 
+  
+  def bark(self): 
+    print(f"{name} says Woof.")
+    
+a = Animal("Max")
+a.eat()
+d = Dog()
+d.bark() 
+    
+    
+  

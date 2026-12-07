@@ -1,5 +1,4 @@
 // render.js — canvas setup and all drawing code
-// Reads globals defined in game.js: CELL, COLS, ROWS, snake, food, score, best, phase
 
 var canvas = document.getElementById('canvas');
 var ctx    = canvas.getContext('2d');
