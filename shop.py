@@ -3,7 +3,7 @@ cart = []
 
 while True:
     try:
-        name = input("Product name:\n").upper()
+        name = input("Product name:\n").strip().upper()
 
         if name.title() in items:
             print(name, "is in our list")
@@ -20,7 +20,13 @@ while True:
         print("We'll get your", product["quantity"], product["name"],
               "at UGX", product["price"])
 
-        cart.append(product)
+        for existing in cart:
+            if existing["name"] == product["name"]:
+                existing["quantity"] += product["quantity"]
+                existing["price"] = product["price"]  # latest price wins
+                break
+            else:
+              cart.append(product)
 
     except ValueError:
         print("Enter valid things")
