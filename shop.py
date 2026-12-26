@@ -1,7 +1,15 @@
 items = ["Bread", "Wine", "Love", "Hate"]
 cart = []
+def add_to_cart(cart, product):
+    for existing in cart:
+        if existing["name"] == product["name"]:
+            existing["quantity"] += product["quantity"]
+            existing["price"] = product["price"]
+            return
+    cart.append(product)  # lined up with "for", not inside it
 
 while True:
+  
     try:
         name = input("Product name:\n").strip().upper()
 
@@ -20,13 +28,7 @@ while True:
         print("We'll get your", product["quantity"], product["name"],
               "at UGX", product["price"])
 
-        for existing in cart:
-            if existing["name"] == product["name"]:
-                existing["quantity"] += product["quantity"]
-                existing["price"] = product["price"]  # latest price wins
-                break
-            else:
-              cart.append(product)
+        add_to_cart(cart, product)
 
     except ValueError:
         print("Enter valid things")
