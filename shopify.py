@@ -115,7 +115,7 @@ def calculate_cart_total():
 print("\nHere's a summary of your cart:")
 
 for product in cart:
-  print(f"{product["name"]}:{product["price"]}")
+  print(f"{product['name']}:{product['price']}")
   
 total = calculate_cart_total()
 print(f"\nYour total is UGX {total:,.2f}")
