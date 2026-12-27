@@ -1,4 +1,4 @@
-import quiz
+
 print("Sophia & Arnold's Shop")
 print("Your order, our profit\n")
 prices = {
