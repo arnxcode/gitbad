@@ -37,7 +37,7 @@ class TriCar(Car):
       
 
 speed = float(input("Whats your car speed? \n"))  
-color = input("Whats it color? \n")
+color = input("Whats it color? \n").strip().lower()
 tyres = int(input("How many tyres does it have? \n"))
             
 
