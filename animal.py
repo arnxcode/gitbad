@@ -3,16 +3,16 @@ class Animal:
     self.name = name 
     
   def eat(self): 
-    print(f"{name} is eating.")
+    print(f"{self.name} is eating.")
     
 class Dog(Animal): 
   
   def bark(self): 
-    print(f"{name} says Woof.")
+    print(f"{self.name} says Woof.")
     
 a = Animal("Max")
 a.eat()
-d = Dog()
+d = Dog("Grey")
 d.bark() 
     
     
