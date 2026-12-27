@@ -108,7 +108,7 @@ def calculate_cart_total():
     total = 0
 
     for product in cart:
-      total = product["price"] * product["quantity"]
+      total += product["price"] * product["quantity"]
          
     return total
 
