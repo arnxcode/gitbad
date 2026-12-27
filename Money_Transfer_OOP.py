@@ -24,14 +24,14 @@ class MobileMoney(PaymentMethod):
     return amount * 0.01
 
   def name(self):
-    return f"Mobile Money."
+    return f"Mobile Money"
 
 class BankTransfer(PaymentMethod):
   def fee(self, amount):
     return 500
 
   def name(self):
-    return f"Bank Transfer."
+    return f"Bank Transfer"
 
 class Account:
   def __init__(self, name, balance=0):
@@ -62,7 +62,7 @@ class Account:
 
   def show_history(self):
     if not self.history:
-      return f"No transactions yet!"
+      print(f"No transactions yet!")
     for t in self.history:
       print(t)
     
@@ -74,7 +74,7 @@ class Payments(Account):
     if 0 < amount and total <= self.balance:
       self.balance -= total
       self.history.append(Transaction(f"{method.name()} payment to {receiver}", total))
-      return ( f"{method.name()} payment to {receiver} of Amount: {amount} successful. \n Fee: UGX{fee} \n Account Number: {number}"
+      return ( f"{method.name()} payment to {receiver} of Amount: UGX{amount} successful. \n Fee: UGX{fee} \n Account Number: {number}"
                
     )
     return f"Payment failed! Insufficient funds!"
@@ -109,8 +109,8 @@ while True:
       account.show_balance()
 
     elif choice == "3":
-      print("1. Pay using Mobile Money. ")
-      print("2. Pay using Bank Transfer.")
+      print("1. Pay using Mobile Money ")
+      print("2. Pay using Bank Transfer")
 
       way = input("Which way? \n")
 
@@ -127,7 +127,7 @@ while True:
       amount = float(input("How much:  "))
       receiver = input("Payment to: ")
       
-      print(account.pay(number, method, amount, receiver))
+      print(account.pay(method, number, amount, receiver))
       account.show_balance()
       
     elif choice == "4":
