@@ -64,7 +64,7 @@ while True:
     receiver = input("Payment to: ")
     
     print(account.pay(number, amount, receiver))
-    print(account.pay(number, amount, receiver))
+    
     account.show_balance
     
   elif choice == "4":
@@ -72,7 +72,7 @@ while True:
     
   elif choice == "5":
     leave = input("Are  to exit? ").strip().lower()
-    leave = input("Are  to exit? ").strip().lower()
+    
     if leave == "yes": 
       break
 
