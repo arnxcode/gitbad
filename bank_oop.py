@@ -5,7 +5,7 @@ class BankAccount:
     
   @property
   def get_owner(self):
-    print("Account owner:", self.owner )
+    return f"Account owner: {self.owner}"
     
   def add_money(self, amount): 
     if amount > 0:
@@ -22,10 +22,10 @@ class BankAccount:
     else: 
       print("Invalid amount")
       
-  @property 
+  @property
   def balance(self): 
     
-    print("Your current balance is: UGX", self.__balance)
+    return f"Your current balance is: UGX", self.__balance
     
 account1 = BankAccount("Arnold", 50000)
 account1.get_owner
