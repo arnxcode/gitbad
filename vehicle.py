@@ -13,7 +13,7 @@ class Boat(Vehicle):
   def move(self): 
     print("The boat is sailing!!")
     
-car1 = Car()
+car1 = Car("Ferrari")
 car1.move()
-boat1 = Boat()
+boat1 = Boat("Yahama")
 boat1.move()
