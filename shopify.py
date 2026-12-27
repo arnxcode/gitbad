@@ -1,3 +1,4 @@
+import quiz
 print("Sophia & Arnold's Shop")
 print("Your order, our profit\n")
 prices = {
@@ -101,17 +102,20 @@ while True:
    else:
         print("\n Please choose again.")
 
-print("\nHere's a summary of your cart:")
+
 def calculate_cart_total():
     
     total = 0
 
     for product in cart:
-          line_total = price * quantity
-          total = calculate_cart_total()
-          total += line_total
+      total = product["price"] * product["quantity"]
          
     return total
-  
 
+print("\nHere's a summary of your cart:")
+
+for product in cart:
+  print(f"{product["name"]}:{product["price"]}")
+  
+total = calculate_cart_total()
 print(f"\nYour total is UGX {total:,.2f}")
